@@ -24,14 +24,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it does | Links |
-|---|---|---|
-| **PayFlow – Payments Backend** | Go microservices (gateway, auth, wallet, transfer, notification, webhook), PostgreSQL per service, Redis, NATS JetStream, saga hold→capture, idempotency, fraud limits | [Live](https://payflow-frontend-nine.vercel.app) · [GitHub](https://github.com/vishalgupta-28/payments-backend) |
-| **DrinkIt** | Quick-commerce beverage delivery, shop-by-occasion, flash deals, live cart | [Live](https://drinkit-wine.vercel.app/) · [GitHub](https://github.com/vishalgupta-28/drinkit) |
-| **Depo** | Legal-tech AI deposition assistant, LangGraph agents, live audio diarization | [GitHub](https://github.com/vishalgupta-28/depo) |
-| **Cluely** | RAG-powered conversational AI, hybrid search, SSE streaming | [Live](https://cluely-workable-frontend.onrender.com/signup) · [GitHub](https://github.com/vishalgupta-28/cluely) |
 
 ---
 
