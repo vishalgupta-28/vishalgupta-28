@@ -54,15 +54,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Vishal's GitHub stats](https://github-readme-stats.vercel.app/api?username=vishalgupta-28&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalgupta-28&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub streak](https://streak-stats.demolab.com?user=vishalgupta-28&theme=tokyonight&hide_border=true)
-
 </div>
 
 ---
