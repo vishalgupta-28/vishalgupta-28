@@ -2,7 +2,7 @@
 
 # Hi there 👋 I'm Vishal Gupta
 
-### Full Stack Developer · MERN · Next.js · Payments Microservices
+### Full Stack Developer · Microservices
 
 *"Always be learning, be passionate, and be hungry."*
 
